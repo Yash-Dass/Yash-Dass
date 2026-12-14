@@ -75,7 +75,7 @@
 
 ###
 
-<h4 data-importer="text" align="left">I am a 300 level Software Engineering Student. I am obsessed with low level lower levels of a computer, particularly the Digital logic level and the operating system level.</h4>
+<h4 data-importer="text" align="left">I am a 300 level Software Engineering Student. I am obsessed with lower levels of a computer, particularly the Digital Logic level and the Operating System level.</h4>
 
 ###
 
@@ -85,7 +85,7 @@
 
 ###
 
-<h4 data-importer="text" align="left">Currently I am working on building a processor in a Digital Logic Simulator. My next project would be building a very basic operating system using C or C++.</h4>
+<h4 data-importer="text" align="left">Currently, I am working on building a simple computer in a Digital Logic Simulator. My next project would be building a very basic operating system using C or C++.</h4>
 
 ###
 
